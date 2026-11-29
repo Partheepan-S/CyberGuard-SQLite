@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- CyberGuard Dark Charcoal & Dark Purple Palette -->
+    <color name="cyber_bg">#18181B</color>
+    <color name="cyber_card">#27213D</color>
+    <color name="cyber_primary">#8B5CF6</color>
+    <color name="cyber_accent">#8B5CF6</color>
+    <color name="cyber_text_primary">#F4F4F5</color>
+    <color name="cyber_text_secondary">#A1A1AA</color>
+    <color name="cyber_button_secondary">#3F3F46</color>
+
+    <!-- Severity Colors -->
+    <color name="severity_critical">#EF4444</color>
+    <color name="severity_high">#F97316</color>
+    <color name="severity_medium">#EAB308</color>
+    <color name="severity_low">#22C55E</color>
+</resources>

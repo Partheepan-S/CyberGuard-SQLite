@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#18181B"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/imgAlert"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_security_add"
+            android:contentDescription="Add Security Alert Image"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Security Alert"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#8B5CF6"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Alert Name -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alert Name"
+            android:textColor="#A1A1AA"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/edtAlertName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter alert name"
+            android:textColor="#F4F4F5"
+            android:textColorHint="#71717A"
+            android:inputType="text"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Source IP Address"
+            android:textColor="#A1A1AA"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/edtSourceIP"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter source IP address"
+            android:textColor="#F4F4F5"
+            android:textColorHint="#71717A"
+            android:inputType="text"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alert Type"
+            android:textColor="#A1A1AA"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupAlertType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/radioMalware"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Malware"
+                android:textColor="#F4F4F5"
+                android:buttonTint="#8B5CF6"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/radioPortScan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Port Scan"
+                android:buttonTint="#8B5CF6"
+                android:textColor="#F4F4F5" />
+
+            <RadioButton
+                android:id="@+id/radioDoS"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DoS Attack"
+                android:buttonTint="#8B5CF6"
+                android:textColor="#F4F4F5" />
+
+        </RadioGroup>
+
+        <!-- Severity -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Severity Level"
+            android:textColor="#A1A1AA"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txtSeverity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Low"
+            android:textSize="16sp"
+            android:textColor="#22C55E"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+
+        <SeekBar
+            android:id="@+id/seekBarSeverity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="3"
+            android:progress="0"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Add Alert Button -->
+        <Button
+            android:id="@+id/btnSaveAlert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Alert"
+            android:backgroundTint="#8B5CF6"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Dashboard"
+            android:backgroundTint="#3F3F46"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

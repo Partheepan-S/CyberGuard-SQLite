@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:background="#27213D">
+
+    <TextView
+        android:id="@+id/txtAlertId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Alert ID: 1"
+        android:textSize="14sp"
+        android:textColor="#A1A1AA" />
+
+    <TextView
+        android:id="@+id/txtAlertName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Unauthorized Login"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#F4F4F5"
+        android:layout_marginTop="6dp" />
+
+    <TextView
+        android:id="@+id/txtSourceIP"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Source IP: 192.168.1.10"
+        android:textSize="14sp"
+        android:textColor="#D4D4D8"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/txtAlertType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Type: Malware"
+        android:textSize="14sp"
+        android:textColor="#D4D4D8"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/txtAlertSeverity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Severity: High"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#F97316"
+        android:layout_marginTop="4dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/btnItemEdit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Edit"
+            android:textSize="14sp"
+            android:backgroundTint="#8B5CF6"
+            android:textColor="#FFFFFF" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/btnItemDelete"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Delete"
+            android:textSize="14sp"
+            android:backgroundTint="#DC2626"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</LinearLayout>
